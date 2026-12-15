@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+data/
+logs/
+*.db
+*.bak
+.claude/

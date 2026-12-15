@@ -1,0 +1,19 @@
+Run in the terminal with these commands to get it as a whole output.
+
+________________________________________________________________
+python run_full_pipeline.py from 16/7/2026 to 29/7/2026
+python run_full_pipeline.py from 16/07/26 to today
+python run_full_pipeline.py from July 16 2026 to July 29 2026
+python run_full_pipeline.py from 2026-07-16 to 2026-07-29
+# Full pipeline (LinkedIn on by default)
+python run_full_pipeline.py from 16/7/2026 to today
+
+# Skip LinkedIn (fall back to old behavior)
+python run_full_pipeline.py from 16/7/2026 to today --no-linkedin
+
+# LinkedIn + Google CSE fallback for unmatched rows
+python run_full_pipeline.py from 16/7/2026 to today --google-cse
+
+# Just LinkedIn on an already-enriched file (standalone)
+python linkedin_lookup.py data/sec_exec_changes_..._enriched.csv
+
